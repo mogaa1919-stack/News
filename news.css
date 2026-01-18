@@ -1,0 +1,11 @@
+body{background-color: white;
+animation: news 10s infinite;}
+
+@keyframes news{
+    0%{background-color: white;}
+    15%{background-color: aliceblue;}
+    25%{background-color: bisque;}
+    50%{background-color: burlywood;}
+    75%{background-color: cadetblue;}
+    100%{background-color: aquamarine;}
+}
